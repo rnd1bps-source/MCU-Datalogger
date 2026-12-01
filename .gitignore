@@ -1,0 +1,11 @@
+# KiCad local history exclusions.
+fp-info-cache
+*-backups/
+*.lck
+
+# Local project preferences
+*.kicad_prl
+.history
+
+# Gerber files
+MCUDataloggerGerber/*
