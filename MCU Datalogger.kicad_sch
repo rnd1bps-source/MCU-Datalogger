@@ -2623,7 +2623,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330E"
 			(at 170.18 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2703,7 +2703,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uF"
 			(at 186.69 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2860,7 +2860,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 95.25 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3042,7 +3042,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 104.14 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3124,7 +3124,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 173.99 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3205,7 +3205,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330E"
 			(at 243.84 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3555,7 +3555,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "16 MHz"
 			(at 190.5 72.3899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3783,7 +3783,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal")
-		(at 33.02 57.15 90)
+		(at 29.21 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3794,7 +3794,7 @@
 		(fields_autoplaced yes)
 		(uuid "7d5d4fe6-1ecb-42bc-94df-b2f2860ade9f")
 		(property "Reference" "Y1"
-			(at 36.83 55.8799 90)
+			(at 33.02 55.8799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3804,8 +3804,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
-			(at 36.83 58.4199 90)
+		(property "Value" "32.768 KHz"
+			(at 33.02 58.4199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3816,7 +3816,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 57.15 0)
+			(at 29.21 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3827,7 +3827,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 57.15 0)
+			(at 29.21 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3838,7 +3838,7 @@
 			)
 		)
 		(property "Description" "Two pin crystal"
-			(at 33.02 57.15 0)
+			(at 29.21 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3865,7 +3865,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 186.69 83.82 90)
+		(at 186.69 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3876,16 +3876,6 @@
 		(fields_autoplaced yes)
 		(uuid "81798f8a-c0df-4df8-b60d-8ba2d59c7f25")
 		(property "Reference" "R4"
-			(at 186.69 77.47 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "R"
 			(at 186.69 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3895,8 +3885,18 @@
 				)
 			)
 		)
+		(property "Value" "10K"
+			(at 186.69 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" ""
-			(at 186.69 85.598 90)
+			(at 186.69 88.138 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3907,7 +3907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 83.82 0)
+			(at 186.69 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3918,7 +3918,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 186.69 83.82 0)
+			(at 186.69 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4127,7 +4127,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 173.99 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4323,7 +4323,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "100nF"
 			(at 240.03 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4405,7 +4405,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4.7K"
 			(at 115.57 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4487,7 +4487,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uF"
 			(at 118.11 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4669,7 +4669,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4.7K"
 			(at 106.68 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
