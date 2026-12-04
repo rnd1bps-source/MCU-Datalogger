@@ -1011,6 +1011,259 @@
 			(embedded_fonts no)
 		)
 	)
+	(hierarchical_label "D3"
+		(shape bidirectional)
+		(at 132.08 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0a3cbf5f-13ea-4e5f-8f41-71339f4fd74e")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 163.83 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11b06a95-67a5-4227-9532-c9249f5c3ab8")
+	)
+	(hierarchical_label "D5"
+		(shape bidirectional)
+		(at 132.08 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1a59f23a-b2aa-4a6e-a897-c257c39199b1")
+	)
+	(hierarchical_label "RESET"
+		(shape passive)
+		(at 152.4 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "284302b6-9405-41c5-9445-21b85eee0a9d")
+	)
+	(hierarchical_label "D7"
+		(shape bidirectional)
+		(at 132.08 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33c6dee8-fd3d-4173-b456-a0cd985ecc05")
+	)
+	(hierarchical_label "MISO"
+		(shape output)
+		(at 152.4 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3695d296-c409-47bb-9774-fab3f362fbf9")
+	)
+	(hierarchical_label "SCK"
+		(shape passive)
+		(at 130.81 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3f67eca5-da31-49a8-b8a5-fead9a7b082f")
+	)
+	(hierarchical_label "MOSI"
+		(shape input)
+		(at 165.1 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "50e6a031-db88-4599-8a81-f900d116ec32")
+	)
+	(hierarchical_label "Tx"
+		(shape output)
+		(at 163.83 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5ef5c72a-3aa3-41f5-9b0e-3e0328e1be12")
+	)
+	(hierarchical_label "D6"
+		(shape bidirectional)
+		(at 132.08 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "69690ab3-6892-4597-8eb2-bde2202fabd8")
+	)
+	(hierarchical_label "SDA"
+		(shape bidirectional)
+		(at 130.81 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6d4ac875-d3d9-4621-b08c-2a8d0065e5c3")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 163.83 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "905c72d6-641d-4474-95ff-a3b66ac64044")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 165.1 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "932ab033-e2e5-4a4c-90f0-df3d6f695469")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 165.1 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "941862f8-1894-405f-ab00-b9fee41ee34a")
+	)
+	(hierarchical_label "SCK"
+		(shape passive)
+		(at 152.4 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "98f55501-4f96-46fd-b185-91e22812a5de")
+	)
+	(hierarchical_label "D4"
+		(shape bidirectional)
+		(at 132.08 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a174e277-e0af-4640-bb70-642daa6ae18a")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 130.81 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c1909ccd-51e7-44c0-8274-6bc5d51477da")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 132.08 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d32795f3-08f3-4e13-b57c-3f2448be7f59")
+	)
+	(hierarchical_label "Rx"
+		(shape input)
+		(at 163.83 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "debfb81e-2659-4814-9883-7b2533f3a55d")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 130.81 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e15b0c99-4e9a-4984-8c12-eec8c3eadc5f")
+	)
+	(hierarchical_label "D8"
+		(shape bidirectional)
+		(at 132.08 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e1f6a629-2a86-4e91-a2fb-a6a28f57fbfc")
+	)
+	(hierarchical_label "D2"
+		(shape bidirectional)
+		(at 132.08 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eb485684-a005-49eb-ad39-deb3bb34ce5f")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 132.08 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ed89e832-08bd-443e-8a3e-6e4ddd3e68e9")
+	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
 		(at 125.73 68.58 0)
